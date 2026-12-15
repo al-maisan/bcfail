@@ -1,6 +1,6 @@
 # Muharem Hrnjadovic
 
-[jobs@sink.tw](mailto:jobs@sink.tw) • [21.hn/contact](https://21.hn/contact) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
+[jobs@sink.tw](mailto:jobs@sink.tw) • [al-maisan.github.io](https://al-maisan.github.io) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
 
 **Backend staff+ engineer and engineering leader, specializing in secure, high-scale crypto/finance systems.**
 
@@ -22,7 +22,6 @@ Most recently backend team lead and top individual contributor at [Infrared Fina
 - **Security:** Threat modeling, intrusion detection, incident response, least-privilege architecture
 - **Leadership:** Hiring, team growth, technical strategy, C-level and investor communication
 
-<div style="page-break-after: always;"></div>
 
 ## Open Source
 
@@ -47,7 +46,6 @@ Backend team lead and top individual contributor for the leading liquid-staking 
 
 *Technologies:* Go, AWS, Terraform, Postgres, Claude Code
 
-<div style="page-break-after: always;"></div>
 
 ### [bloXroute Labs](https://bloxroute.com/), remote — team lead (*contract*)
 
@@ -82,7 +80,6 @@ Responsible for product delivery with a focus on technical strategy and engineer
 
 Technologies used: go, rust, postgres, vault, kubernetes, ICP
 
-<div style="page-break-after: always;"></div>
 
 ### evrynet, remote — CTO (*contract*)
 
@@ -122,7 +119,6 @@ Member of Kraken's first big data team, responsible for the design and implement
 
 Technologies used: go, python, mariadb, apache kafka + airflow
 
-<div style="page-break-after: always;"></div>
 
 ### Sygnum AG, Zürich — CTO / Technical Adviser
 
