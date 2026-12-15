@@ -1,6 +1,6 @@
 # Muharem Hrnjadovic
 
-[jobs@sink.tw](mailto:jobs@sink.tw) • [al-maisan.github.io](https://al-maisan.github.io) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
+[jobs@sink.tw](mailto:jobs@sink.tw) • [about me](https://al-maisan.github.io) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
 
 **Backend staff+ engineer and engineering leader, specializing in secure, high-scale crypto/finance systems.**
 
