@@ -1,6 +1,6 @@
 # Muharem Hrnjadovic
 
-[jobs@sink.tw](mailto:jobs@sink.tw) • [21.hn/contact](https://21.hn/contact) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
+[jobs@sink.tw](mailto:jobs@sink.tw) • [about me](https://al-maisan.github.io) • [github.com/al-maisan](https://github.com/al-maisan) • [linkedin.com/in/mhrnjad](https://www.linkedin.com/in/mhrnjad/)
 
 **Backend staff+ engineer for data reliability and platform operations.** Large Postgres, transaction-signing correctness, zero-incident operations, and disciplined cloud cost control in Go and Python.
 
