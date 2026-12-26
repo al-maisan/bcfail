@@ -57,7 +57,7 @@ The home page says that commits to the site are signed with the OpenPGP key `1E0
 1. Import the public key from the link on the [home page](https://al-maisan.github.io/bcfail/).
 2. Run `git log --show-signature` in a clone of this repo.
 
-The one merge commit made with GitHub's merge button is signed by GitHub's own key instead. GitHub shows it as "Verified".
+Commits made with GitHub's merge button are signed by GitHub's own key instead. GitHub shows them as "Verified".
 
 ## Contributing
 
